@@ -70,11 +70,9 @@ Note: User can define other structures here, such as `https://`
 | &nbsp;  | &nbsp;  | &nbsp;  |  next, have `"`  |
 | &nbsp;  | &nbsp;  | &nbsp;  |  next, don't have `"`, `=` nor `<` in any of the following characters  |
 | &nbsp;  | &nbsp;  | &nbsp;  |  ends with `"`  |
-| not_ro_slash_spaces  | `/ [/] /g`  | Find globally strings that have ` / `  | &nbsp;  |
 | not_ro_ampersand  | `/[&](?!.{1,7}?[;=])/g`  | Find globally strings, using negative lookahead and lazy matching  | starts with `&`   |
 | &nbsp;  | &nbsp;  | &nbsp;   |  doesn't have `;` nor `=` after 1 to 7 characters  |
 | &nbsp;  | &nbsp;  | &nbsp; |  `;` is for HTML entities AND `=` is for URL parameters  |
-| not_ro_dash  | `/[—]/g` | Find globally strings with ` — ` | &nbsp;  |
 
 ## return
 { <br>
