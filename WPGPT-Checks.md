@@ -57,7 +57,6 @@ If original end character is **different** than translation end character, then 
 #### D.2 Warning words
 If a user defined word is found in translation &rarr; Warning: Using *this bad word*.
 
-~#### D.3 Notice words~
 #### D.3 Match symbol count
 If a user defined symbol count is not matching between original and translated &rarr; Warning: Missing/Additional *this symbol*.
 Note: User can define other structures here, such as `https://`
