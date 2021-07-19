@@ -1,4 +1,4 @@
-Please test the following:
+Please test the following, both using the extension and the UserScript
 
 - [x] C: Consistency tools on or off
 - [x] C: QuickLinks - copy & open, remember option
@@ -56,5 +56,8 @@ Please test the following:
 Things to check they work before a release:
 
 - [x] UserScript is updated.
-- [ ] WPGPT_VERSION is updated.
-- [ ] API version is updated.
+- [x] WPGPT_VERSION is updated.
+- [x] API version is updated.
+- [x] Test update workflow
+
+Ready to release a new version!
