@@ -1,43 +1,43 @@
 Please test the following:
 
-- [ ] C: Consistency tools on or off
-- [ ] C: QuickLinks - copy & open, remember option
-- [ ] C: Search in projects - all projects, plugin slug, remember options
-- [ ] C: Consistency suggestions - loading, insert into editor, remember state
-- [ ] C: GT button - open, remember state
+- [x] C: Consistency tools on or off
+- [x] C: QuickLinks - copy & open, remember option
+- [x] C: Search in projects - all projects, plugin slug, scroll to section, remember options
+- [x] C: Consistency suggestions - loading, insert into editor, remember state
+- [x] C: GT button - open, remember state
 
 <br>
 
-- [ ] GC: additional/missing end or start space
-- [ ] GC: additional/missing end period symbol
-- [ ] GC: additional/missing end colon
-- [ ] GC: missing end ? or !
-- [ ] GC: prevent saving words
-- [ ] GC: count and match words
-- [ ] GC: warning labels
-
-<br>
-
-
-- [ ] LC: custom period symbol
-- [ ] LC: wrong diacritics
-- [ ] LC: wrong quotes
-- [ ] LC: wrong &
-- [ ] LC: wrong /
-- [ ] LC: wrong —
+- [x] GC: additional/missing end or start space ([missing end space](https://translate.wordpress.org/projects/wp-plugins/updraftplus/stable/ro/default/?filters%5Bstatus%5D=either&filters%5Boriginal_id%5D=11579622&filters%5Btranslation_id%5D=86600441), [additional end space](https://translate.wordpress.org/projects/wp-plugins/updraftplus/stable/ro/default/?filters%5Bstatus%5D=either&filters%5Boriginal_id%5D=635658&filters%5Btranslation_id%5D=86324790), [additional start space](https://translate.wordpress.org/projects/wp-plugins/updraftplus/stable/ro/default/?filters%5Bstatus%5D=either&filters%5Boriginal_id%5D=635658&filters%5Btranslation_id%5D=86714089), [missing start space](https://translate.wordpress.org/projects/wp-plugins/ultimate-social-media-icons/stable/ro/default/?filters%5Bstatus%5D=either&filters%5Boriginal_id%5D=11324038&filters%5Btranslation_id%5D=86562924))
+- [x] GC: additional/missing end period symbol ([missing end period symbol](https://translate.wordpress.org/projects/wp-plugins/ultimate-social-media-icons/stable/ro/default/?filters%5Bstatus%5D=either&filters%5Boriginal_id%5D=11324044&filters%5Btranslation_id%5D=86562853), [additional end period symbol](https://translate.wordpress.org/projects/wp-plugins/ultimate-social-media-icons/stable/ro/default/?filters%5Bstatus%5D=either&filters%5Boriginal_id%5D=11324086&filters%5Btranslation_id%5D=86562316))
+- [x] GC: additional/missing end colon ([missing end colon](https://translate.wordpress.org/projects/wp-plugins/ultimate-social-media-icons/stable/ro/default/?filters%5Bstatus%5D=either&filters%5Boriginal_id%5D=11324324&filters%5Btranslation_id%5D=86714093), [additional end colon](https://translate.wordpress.org/projects/wp-plugins/ultimate-social-media-icons/stable/ro/default/?filters%5Bstatus%5D=either&filters%5Boriginal_id%5D=11323920&filters%5Btranslation_id%5D=86714096))
+- [x] GC: missing end ? or ! ([missing end ?](https://translate.wordpress.org/projects/wp-plugins/ultimate-social-media-icons/stable/ro/default/?filters%5Bstatus%5D=either&filters%5Boriginal_id%5D=11323967&filters%5Btranslation_id%5D=86714101), [missing end !](https://translate.wordpress.org/projects/wp-plugins/ultimate-social-media-icons/stable/ro/default/?filters%5Bstatus%5D=either&filters%5Boriginal_id%5D=11324351&filters%5Btranslation_id%5D=86714106))
+- [x] GC: prevent saving words
+- [x] GC: count and match words
+- [x] GC: warning labels
 
 <br>
 
 
-- [ ] HT: History compare
-- [ ] HT: History count
-- [ ] HT: History Tools in History page
+- [x] LC: custom period symbol (set custom symbol to `。` and check [ja project](https://translate.wordpress.org/projects/wp/dev/ja/default/))
+- [x] LC: wrong diacritics ([string to test](https://translate.wordpress.org/projects/wp-plugins/updraftplus/stable/ro/default/?filters%5Bstatus%5D=either&filters%5Boriginal_id%5D=635658&filters%5Btranslation_id%5D=86341706))
+- [x] LC: wrong quotes ([string to test](https://translate.wordpress.org/projects/wp-plugins/updraftplus/stable/ro/default/?filters%5Bstatus%5D=either&filters%5Boriginal_id%5D=635658&filters%5Btranslation_id%5D=86341706))
+- [x] LC: wrong & ([string to test](https://translate.wordpress.org/projects/wp-plugins/updraftplus/stable/ro/default/?filters%5Bstatus%5D=either&filters%5Boriginal_id%5D=635658&filters%5Btranslation_id%5D=86341706))
+- [x] LC: wrong / ([string to test](https://translate.wordpress.org/projects/wp-plugins/updraftplus/stable/ro/default/?filters%5Bstatus%5D=either&filters%5Boriginal_id%5D=635658&filters%5Btranslation_id%5D=86341706))
+- [x] LC: wrong — ([string to test](https://translate.wordpress.org/projects/wp-plugins/updraftplus/stable/ro/default/?filters%5Bstatus%5D=either&filters%5Boriginal_id%5D=635658&filters%5Btranslation_id%5D=86341706))
 
 <br>
 
 
-- [ ] Save before leaving prompt
-- [ ] Custom keyboard shortcuts
+- [x] HT: History compare
+- [x] HT: History count
+- [x] HT: History Tools in History page
+
+<br>
+
+
+- [x] Save before leaving prompt
+- [x] Custom keyboard shortcuts
 
 <br>
 
@@ -55,6 +55,6 @@ Please test the following:
 
 Things to check they work before a release:
 
-- [ ] UserScript is updated.
+- [x] UserScript is updated.
 - [ ] WPGPT_VERSION is updated.
 - [ ] API version is updated.
