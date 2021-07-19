@@ -1,30 +1,46 @@
-[ ] C: Consistency tools on or off
-[ ] C: QuickLinks - copy & open, remember option
-[ ] C: Search in projects - all projects, plugin slug, remember options
-[ ] C: Consistency suggestions - loading, insert into editor, remember state
-[ ] C: GT button - open, remember state
+Please test the following:
 
-[ ] GC: additional/missing end or start space
-[ ] GC: additional/missing end period symbol
-[ ] GC: additional/missing end colon
-[ ] GC: missing end ? or !
-[ ] GC: prevent saving words
-[ ] GC: count and match words
-[ ] GC: warning labels
+- [ ] C: Consistency tools on or off
+- [ ] C: QuickLinks - copy & open, remember option
+- [ ] C: Search in projects - all projects, plugin slug, remember options
+- [ ] C: Consistency suggestions - loading, insert into editor, remember state
+- [ ] C: GT button - open, remember state
 
-[ ] LC: custom period symbol
-[ ] LC: wrong diacritics
-[ ] LC: wrong quotes
-[ ] LC: wrong &
-[ ] LC: wrong /
-[ ] LC: wrong —
+<br>
 
-[ ] HT: History compare
-[ ] HT: History count
-[ ] HT: History Tools in History page
+- [ ] GC: additional/missing end or start space
+- [ ] GC: additional/missing end period symbol
+- [ ] GC: additional/missing end colon
+- [ ] GC: missing end ? or !
+- [ ] GC: prevent saving words
+- [ ] GC: count and match words
+- [ ] GC: warning labels
 
-[ ] Save before leaving prompt
-[ ] Custom keyboard shortcuts
+<br>
+
+
+- [ ] LC: custom period symbol
+- [ ] LC: wrong diacritics
+- [ ] LC: wrong quotes
+- [ ] LC: wrong &
+- [ ] LC: wrong /
+- [ ] LC: wrong —
+
+<br>
+
+
+- [ ] HT: History compare
+- [ ] HT: History count
+- [ ] HT: History Tools in History page
+
+<br>
+
+
+- [ ] Save before leaving prompt
+- [ ] Custom keyboard shortcuts
+
+<br>
+
 
 | Action | Shortcut | Alternative Shortcut |
 | --- | --- | --- |
@@ -34,8 +50,11 @@
 | **G**oogle Translate | Alt + **G** | 
 | Focus on **S**earch in **P**rojects  |   Alt + **S**  |  Alt + **P** |
 
+<br>
+
+
 Things to check they work before a release:
 
-[ ] UserScript is updated.
-[ ] WPGPT_VERSION is updated.
-[ ] API version is updated.
+- [ ] UserScript is updated.
+- [ ] WPGPT_VERSION is updated.
+- [ ] API version is updated.
