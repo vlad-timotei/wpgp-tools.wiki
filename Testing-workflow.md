@@ -29,8 +29,16 @@ Please test the following, both using the extension and the UserScript
 <br>
 
 
-- [x] HT: History compare
-- [x] HT: History count
+- [x] HT: History compare:
+
+| String status | Compared with |
+| --- | --- |
+| Old | Current |
+| Rejected | Current |
+| Waiting | Current |
+| Fuzzy | Waiting |
+
+- [x] HT: History count: old, untranslated, fuzzy, rejected, waiting, empty history, huge history
 - [x] HT: History Tools in History page
 
 <br>
