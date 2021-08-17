@@ -43,8 +43,11 @@ Please test the following, both using the extension and the UserScript
 
 <br>
 
-
+- [x] Anonymous user
+- [x] Local date/time
 - [x] Save before leaving prompt
+- [x] Backup settings
+- [x] GD Compatibility
 - [x] Custom keyboard shortcuts
 
 <br>
@@ -59,6 +62,7 @@ Please test the following, both using the extension and the UserScript
 | Focus on **S**earch in **P**rojects  |   Alt + **S**  |  Alt + **P** |
 
 <br>
+
 
 
 Things to check they work before a release:
