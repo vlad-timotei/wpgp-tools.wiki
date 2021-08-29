@@ -3,8 +3,12 @@ Please test the following, both using the extension and the UserScript
 - [x] C: Consistency tools on or off
 - [x] C: QuickLinks - copy & open, remember option
 - [x] C: Search in projects - all projects, plugin slug, scroll to section, remember options
-- [x] C: Consistency suggestions - loading, insert into editor, remember state
+- [x] C: Consistency suggestions singular and plural - loading, insert into editor, remember state
 - [x] C: GT button - open, remember state
+- [x] C: Anonymous author filter checkbox
+- [x] C: Localized dates
+- [x] C: Non-translatable items
+- [x] C: GTE/PTE Bulk Consistency replacement - Choose, Ignore, Replace, Reject
 
 <br>
 
