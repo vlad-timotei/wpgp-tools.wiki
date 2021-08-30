@@ -47,8 +47,6 @@ Please test the following, both using the extension and the UserScript
 
 <br>
 
-- [x] Anonymous user
-- [x] Local date/time
 - [x] Save before leaving prompt
 - [x] Backup settings
 - [x] GD Compatibility
@@ -64,7 +62,7 @@ Please test the following, both using the extension and the UserScript
 | Copy consistency #**3** | Alt + **3** | *works for 1-3* |
 | **G**oogle Translate | Alt + **G** | 
 | Focus on **S**earch in **P**rojects  |   Alt + **S**  |  Alt + **P** |
-
+| Insert all **N**on-translatables | Alt + **N** |
 <br>
 
 
