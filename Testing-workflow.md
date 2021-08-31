@@ -74,4 +74,8 @@ Things to check they work before a release:
 - [x] API version is updated.
 - [x] Test update workflow
 
+- [x] Update Readme
+- [x] Update Changelog
+- [x] Update Video Demos
+
 Ready to release a new version!
