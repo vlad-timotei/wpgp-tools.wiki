@@ -66,7 +66,7 @@ Note: User can define other structures here, such as `https://`
 | var  | regex | info | details | 
 | ------------- | ------------- | ------------- | ------------- |
 | not_ro_diacritics  | `/[ãşţ]/ig`  | Find globally, case insensitive any of the chars inside `[]`  | &nbsp;  |
-| not_ro_quotes  | `/(?<!=)"(?:[^"<=>]*)"|(?<!=)'(?:[^'<=>]*)'/g;`  | Find globally strings, using a non-capturing group  | doesn't start with `=`   |
+| not_ro_quotes  | `/(?<!=)"(?:[^"<=>]*)"\|(?<!=)'(?:[^'<=>]*)'/g;`  | Find globally strings, using a non-capturing group  | doesn't start with `=`   |
 | &nbsp;  | &nbsp;  | &nbsp;  |  next, have `"`  |
 | &nbsp;  | &nbsp;  | &nbsp;  |  next, don't have `"`, `=`, `<` nor `>` in any of the following characters  |
 | &nbsp;  | &nbsp;  | &nbsp;  |  ends with `"`  |
